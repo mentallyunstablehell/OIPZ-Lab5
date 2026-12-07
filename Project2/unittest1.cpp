@@ -1,7 +1,8 @@
 #include "pch.h"
 #include "CppUnitTest.h"
-// ВАЖЛИВО: тут вставте свій шлях до FunctionSolver.cpp (ПКМ на файлі -> Copy Path)
-#include "C:\Users\boiko\source\repos\Project2\Project2\FunctionSolver.cpp"
+#include <iostream>
+#include <stdexcept>
+#include "D:\Новая папка\OIPZ-Lab5\Project2\FunctionSolver.cpp"
 
 using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 
